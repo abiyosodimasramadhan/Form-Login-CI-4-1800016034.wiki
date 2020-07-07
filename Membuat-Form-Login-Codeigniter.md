@@ -45,10 +45,20 @@ Alur Kerja Framework CodeIgniter
 Software Requirement
 
 - XAMPP : XAMPP merupakan web server open source yang berjalan pada sistem operasi cross-platform Windows, Linux, MacOS dan database di localhost komputer. 
+
+ Terlebih dahulu yang kita siapkan adalah menginstal XAMPP https://www.apachefriends.org/index.html apabila sudah di instal kita jalankan Web Serve nya dengan menjalankan Apache dan MySql.
+
+![6](https://user-images.githubusercontent.com/62317755/86833673-0b10e100-c0c4-11ea-8ad0-35195a0c4565.JPG)
+
 - Composer : Composer adalah program untuk manajemen proyek PHP dan agar kita bisa menginstal Codeigniter melalui comenpront pada komputer.
+
+Setelah itu kita lanjut dengan menginstal Composer https://getcomposer.org/
+
+![3](https://user-images.githubusercontent.com/62317755/86834025-85d9fc00-c0c4-11ea-8c1c-fbb2eb9bb6a2.JPG)
+
 - Visual Studio Cose : Code Editor
 
-@
+
 
 
 
