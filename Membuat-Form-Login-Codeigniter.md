@@ -29,7 +29,16 @@ Keuntungan Code Igniter
 - Kompatible dengan berbagai jenis database
 - Ramah pemula dengan menghadirkan dokumentasi User_Guide
 
-Perbandingan PHP Biasa dengan CodeIgniter
+Alur Kerja Framework CodeIgniter
+
+![2](https://user-images.githubusercontent.com/62317755/86829118-3bee1780-c0be-11ea-88e1-aef68222fc74.jpg)
+
+- Index.php: Index.php disini berfungsi sebagai file pertama dalam program yang akan dibaca oleh program.
+- The Router: Router akan memeriksa HTTP request untuk menentukan hal apa yang harus dilakukan oleh program.
+- Cache File: Apabila dalam program sudah terdapat “cache file” maka file tersebut akan langsung dikirim ke browser. File cache inilah yang dapat membuat sebuah website dapat di buka dengan lebih cepat. Cache file dapat melewati proses yang sebenarnya harus dilakukan oleh program codeigniter.
+- Security: Sebelum file controller di load keseluruhan, HTTP request dan data yang disubmit oleh user akan disaring terlebih dahulu melalui fasilitas security yang dimiliki oleh codeigniter.
+- Controller: Controller akan membuka file model, core libraries, helper dan semua resources yang dibutuhkan dalam program tersebut.
+- View: Hal yang terakhir akan dilakukan adalah membaca semua program yang ada dalam view file dan mengirimkannya ke browser supaya dapat dilihat. Apabila file view sudah ada yang di “cache” maka file view baru yang belum ter-cache akan mengupdate file view yang sudah ada.
 
 
 
