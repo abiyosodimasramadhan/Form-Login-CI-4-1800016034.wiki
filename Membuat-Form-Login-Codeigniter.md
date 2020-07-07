@@ -56,7 +56,15 @@ Setelah itu kita lanjut dengan menginstal Composer https://getcomposer.org/
 
 ![3](https://user-images.githubusercontent.com/62317755/86834025-85d9fc00-c0c4-11ea-8c1c-fbb2eb9bb6a2.JPG)
 
-- Visual Studio Cose : Code Editor
+- CodeIgniter : Menginstal CodeIgniter pada file XAMPP dan pilih file htdocs untuk membuat file CodeIgniternya https://codeigniter.com/
+
+![4](https://user-images.githubusercontent.com/62317755/86834701-537cce80-c0c5-11ea-9fd9-1aec0192f598.JPG)
+
+Untuk menjalankan servenya kita ketik pada comenpront komputer kita dengan menulis php spark serve
+
+![5](https://user-images.githubusercontent.com/62317755/86834711-55469200-c0c5-11ea-89db-8c26ebd9a89f.JPG)
+
+- Visual Studio Cose : Code Editor https://code.visualstudio.com/
 
 
 
