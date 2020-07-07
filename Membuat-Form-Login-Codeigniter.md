@@ -40,5 +40,13 @@ Alur Kerja Framework CodeIgniter
 - Controller: Controller akan membuka file model, core libraries, helper dan semua resources yang dibutuhkan dalam program tersebut.
 - View: Hal yang terakhir akan dilakukan adalah membaca semua program yang ada dalam view file dan mengirimkannya ke browser supaya dapat dilihat. Apabila file view sudah ada yang di “cache” maka file view baru yang belum ter-cache akan mengupdate file view yang sudah ada.
 
+- Membuat Form Login
+
+Software Requirement
+
+- XAMPP : XAMPP merupakan web server open source yang berjalan pada sistem operasi cross-platform Windows, Linux, MacOS dan database di localhost komputer. 
+- Composer : Composer adalah program untuk manajemen proyek PHP dan agar kita bisa menginstal Codeigniter melalui comenpront pada komputer.
+- Visual Studio Cose : Code Editor
+
 
 
