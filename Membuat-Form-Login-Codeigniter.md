@@ -8,6 +8,27 @@ CodeIgniter menjadi sebuah framework PHP dengan model MVC (Model, View, Controll
 
 CodeIgniter pertamakali dikembangkan pada tahun 2006 oleh Rick Ellis. Dengan logo api yang menyala, CodeIgniter dengan cepat “membakar” semangat para web developer untuk mengembangkan web dinamis dengan cepat dan mudah menggunakan framework PHP yang satu ini.
 
+Fitur-Fitur Code Igniter
+- Framework berbasis Model-View-Controller (MVC)
+- Support terhadap mayoritas jenis Database
+- Mendukung Query Builder
+- Bersifat Independent
+- Validasi Form dan Data
+- Session Management
+- Mengamankan website dari XSS (Cross site scripting)
+- File Uploading class
+
+Keuntungan Code Igniter
+
+- Cepat, Ringan, dan dapat diandalkan
+- Codeigniter adalah cara paling mudah untuk memanfaatkan program modular
+- PHP Codeigniter kompatibel dengan sebagian besar server web, berbagai sistem operasi dan platform.
+- Dapat digunakan di banyak sistem manajemen database
+- Code Igniter memiliki bahasa program yang sama dengan yang digunakan pada website
+- Memiliki komunitas besar, jadi kamu bisa dengan mudah mencari informasi ketika mengalami kesulitan di Code Igniter
+- Kompatible dengan berbagai jenis database
+- Ramah pemula dengan menghadirkan dokumentasi User_Guide
+
 Perbandingan PHP Biasa dengan CodeIgniter
 
 
