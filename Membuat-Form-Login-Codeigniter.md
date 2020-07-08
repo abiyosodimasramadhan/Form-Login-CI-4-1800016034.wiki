@@ -78,8 +78,22 @@ Untuk menjalankan servenya kita ketik pada comenpront komputer kita dengan menul
 
 - Tampilan skrip View login.
 
-
 ![17](https://user-images.githubusercontent.com/62317755/86949926-9dbf8780-c179-11ea-8ff9-1248b031424c.JPG)
+
+- Tampilan Create an Account.
+
+![7](https://user-images.githubusercontent.com/62317755/86950210-16264880-c17a-11ea-8a08-7c5e74511976.JPG)
+
+- Tampilan Skrip Controller registration.
+
+![19](https://user-images.githubusercontent.com/62317755/86950660-a06eac80-c17a-11ea-85c5-4fb8df77f362.JPG)
+
+- Tampilan skrip View registration
+
+![18](https://user-images.githubusercontent.com/62317755/86950649-9e0c5280-c17a-11ea-9bec-ea58462a7df6.JPG)
+
+
+
 
 
 
