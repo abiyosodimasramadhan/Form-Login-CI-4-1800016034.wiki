@@ -102,6 +102,21 @@ Untuk menjalankan servenya kita ketik pada comenpront komputer kita dengan menul
 
 ![15](https://user-images.githubusercontent.com/62317755/86948376-3ef90e80-c177-11ea-933c-37ef3688b00a.JPG)
 
+- Tampilan skrip View index
+
+![20](https://user-images.githubusercontent.com/62317755/86953425-a1094200-c17e-11ea-8539-eff0925a5096.JPG)
+
+- Apabila kita akan melakukan logout maka tampilanya seperti ini.
+
+![13](https://user-images.githubusercontent.com/62317755/86953678-f34a6300-c17e-11ea-801f-14340f93c629.JPG)
+
+dan kita klik tombol logoutnya dan akan kembali ke menu login page.
+
+![14](https://user-images.githubusercontent.com/62317755/86953805-25f45b80-c17f-11ea-9861-1b26309e4a2f.JPG)
+
+
+
+
 
 
 
