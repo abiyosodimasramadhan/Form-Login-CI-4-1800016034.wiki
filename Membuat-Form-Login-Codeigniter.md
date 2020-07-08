@@ -72,8 +72,6 @@ Untuk menjalankan servenya kita ketik pada comenpront komputer kita dengan menul
 
 - Tampilan Skrip Controller login.
 
-![15](https://user-images.githubusercontent.com/62317755/86948376-3ef90e80-c177-11ea-933c-37ef3688b00a.JPG)
-
 ![16](https://user-images.githubusercontent.com/62317755/86948384-415b6880-c177-11ea-97a4-433d018c6243.JPG)
 
 - Tampilan skrip View login.
@@ -95,6 +93,14 @@ Untuk menjalankan servenya kita ketik pada comenpront komputer kita dengan menul
 - Setelah kita berhasil melakukan Register Account, maka kita selanjutkan akan di arahkan kembali ke halaman login page dan melakukan login account kita.
 
 ![10](https://user-images.githubusercontent.com/62317755/86951503-d5c7ca00-c17b-11ea-9714-8341e7cc5b30.JPG) 
+
+- Setelah kita melakukan login account maka selanjutnya kita akan berada pada halaman utamannya.
+
+![11](https://user-images.githubusercontent.com/62317755/86952888-d9f4e700-c17d-11ea-8181-d2f3039c144b.JPG)
+
+- Tampilan Skrip Controller index.
+
+![15](https://user-images.githubusercontent.com/62317755/86948376-3ef90e80-c177-11ea-933c-37ef3688b00a.JPG)
 
 
 
