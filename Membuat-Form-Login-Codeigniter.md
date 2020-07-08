@@ -92,6 +92,9 @@ Untuk menjalankan servenya kita ketik pada comenpront komputer kita dengan menul
 
 ![18](https://user-images.githubusercontent.com/62317755/86950649-9e0c5280-c17a-11ea-9bec-ea58462a7df6.JPG)
 
+- Setelah kita berhasil melakukan Register Account, maka kita selanjutkan akan di arahkan kembali ke halaman login page dan melakukan login account kita.
+
+![10](https://user-images.githubusercontent.com/62317755/86951503-d5c7ca00-c17b-11ea-9714-8341e7cc5b30.JPG) 
 
 
 
