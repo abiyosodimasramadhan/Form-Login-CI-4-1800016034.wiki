@@ -70,6 +70,12 @@ Untuk menjalankan servenya kita ketik pada comenpront komputer kita dengan menul
 
 ![7](https://user-images.githubusercontent.com/62317755/86835827-deaa9400-c0c6-11ea-9139-0fefef2a3351.JPG)
 
+- Tampilan Skrip Controller login.
+
+![15](https://user-images.githubusercontent.com/62317755/86948376-3ef90e80-c177-11ea-933c-37ef3688b00a.JPG)
+
+![16](https://user-images.githubusercontent.com/62317755/86948384-415b6880-c177-11ea-97a4-433d018c6243.JPG)
+
 
 
 
