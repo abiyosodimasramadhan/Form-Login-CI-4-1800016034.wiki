@@ -76,6 +76,13 @@ Untuk menjalankan servenya kita ketik pada comenpront komputer kita dengan menul
 
 ![16](https://user-images.githubusercontent.com/62317755/86948384-415b6880-c177-11ea-97a4-433d018c6243.JPG)
 
+- Tampilan skrip View login.
+
+
+![17](https://user-images.githubusercontent.com/62317755/86949926-9dbf8780-c179-11ea-8ff9-1248b031424c.JPG)
+
+
+
 
 
 
