@@ -114,6 +114,15 @@ dan kita klik tombol logoutnya dan akan kembali ke menu login page.
 
 ![14](https://user-images.githubusercontent.com/62317755/86953805-25f45b80-c17f-11ea-9861-1b26309e4a2f.JPG)
 
+- Tampilan Skrip Controller logout.
+
+![21](https://user-images.githubusercontent.com/62317755/86954011-7ff52100-c17f-11ea-998b-c7f810cf2de6.JPG)
+
+- Tampilan dari Data Basenya.
+
+![22](https://user-images.githubusercontent.com/62317755/86954779-c8f9a500-c180-11ea-9e32-4c7df9af4354.JPG)
+
+
 
 
 
