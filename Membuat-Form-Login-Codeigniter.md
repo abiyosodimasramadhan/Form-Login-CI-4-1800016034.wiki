@@ -82,7 +82,7 @@ Untuk menjalankan servenya kita ketik pada comenpront komputer kita dengan menul
 
 - Tampilan Create an Account.
 
-![7](https://user-images.githubusercontent.com/62317755/86950210-16264880-c17a-11ea-8a08-7c5e74511976.JPG)
+![8](https://user-images.githubusercontent.com/62317755/86950836-e4fa4800-c17a-11ea-960e-3b4886dcfc15.JPG)
 
 - Tampilan Skrip Controller registration.
 
